@@ -23,6 +23,7 @@ $global:apps = @(
     @{Name="Spotify";            Id="Spotify.Spotify";                        ChocoId="spotify";                 Cat=3; Sel=$false; Scope="User"},
     @{Name="OBS Studio";         Id="OBSProject.OBSStudio";                   ChocoId="obs-studio";              Cat=3; Sel=$false},
     @{Name="K-Lite Codec Pack";  Id="CodecGuide.K-LiteCodecPack.Standard";    ChocoId="k-litecodecpack-standard";Cat=3; Sel=$false},
+    @{Name="Klakk (Trial)";      Id="Klakk.Klakk";                            ChocoId="klakk";                   Cat=3; Sel=$false; Scope="User"},
     @{Name="Audacity";           Id="Audacity.Audacity";                      ChocoId="audacity";                Cat=3; Sel=$false},
     @{Name="GIMP";               Id="GIMP.GIMP";                              ChocoId="gimp";                    Cat=3; Sel=$false},
     @{Name="7-Zip";              Id="7zip.7zip";                              ChocoId="7zip";                    Cat=4; Sel=$false},

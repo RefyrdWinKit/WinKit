@@ -25,7 +25,7 @@ powershell -ExecutionPolicy Bypass -File winkit.ps1
 ## Возможности
 
 - Переключение пакетного менеджера: **WinGet** или **Chocolatey** (установка Chocolatey по запросу)
-- Каталог из 42 приложений в 7 категориях (`src/config/Apps.ps1`)
+- Каталог из 43 приложений в 7 категориях (`src/config/Apps.ps1`)
 - Онлайн-поиск по репозиторию WinGet или Chocolatey из строки поиска (`Enter`)
 - Фоновое сканирование установленных программ и доступных обновлений
 - Обновление всех устаревших программ одной кнопкой `Upgrade All` (`winget upgrade --all` / `choco upgrade all`)
